@@ -1,0 +1,50 @@
+[
+  {
+    "student_id": "STU001",
+    "student_name": "Aarav Sharma",
+    "subject": "AI Security",
+    "score": 88.5
+  },
+  {
+    "student_id": "STU002",
+    "student_name": "Priya Nair",
+    "subject": "Python Engineering",
+    "score": 94.0
+  },
+  {
+    "student_id": "STU003",
+    "student_name": "Rohan Verma",
+    "subject": "AI Security",
+    "score": 76.0
+  },
+  {
+    "student_id": "STU004",
+    "student_name": "Sneha Kulkarni",
+    "subject": "Database Systems",
+    "score": 91.5
+  },
+  {
+    "student_id": "STU005",
+    "student_name": "Vikram Patel",
+    "subject": "Python Engineering",
+    "score": 68.0
+  },
+  {
+    "student_id": "STU006",
+    "student_name": "Ananya Iyer",
+    "subject": "Database Systems",
+    "score": 84.0
+  },
+  {
+    "student_id": "STU007",
+    "student_name": "Karthik Reddy",
+    "subject": "AI Security",
+    "score": 79.5
+  },
+  {
+    "student_id": "STU008",
+    "student_name": "Meera Joshi",
+    "subject": "Python Engineering",
+    "score": 96.0
+  }
+]

@@ -1,0 +1,9 @@
+name,email
+Rahul,rahul@example.com
+Priya,priya@example.com
+Arjun,arjun@example.com
+Sneha Kulkarni, sneha.kulkarni@example.com 
+Vikram Patel,vikram.patel@example.com
+Rahul Duplicate,rahul@example.com
+Invalid User,not-an-email
+,missingname@example.com
